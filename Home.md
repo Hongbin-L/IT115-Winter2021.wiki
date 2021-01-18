@@ -1,1 +1,1 @@
-Welcome to the IT115-Winter2021 wiki!
+I think AI is the trend of modern technology development. 
